@@ -5,6 +5,8 @@
 # Shell Configuration
     export ANT_HOME=~/apache-ant-1.9.4
     export CATALINA_HOME=~/apache-tomcat-8.0.15
+    export CATALINA_OPTS="-agentlib:jdwp=transport=dt_socket,address=8000,server=y,suspend=n"
+
     export PATH=$ANT_HOME/bin:$CATALINA_HOME/bin:$PATH
 
 # SSL Configuration
