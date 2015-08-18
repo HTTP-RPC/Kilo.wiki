@@ -19,3 +19,16 @@ Uncomment the SSL Connector element in _$CATALINA_HOME/conf/server.xml_ and add 
     keystoreFile="${catalina.base}/conf/tomcat.keystore" keyAlias="tomcat" keystorePass="password"
 
 Uncomment role and user information in _$CATALINA_HOME/conf/tomcat-users.xml_.
+
+# Server Configuration
+In _$CATALINA_HOME/conf/Catalina/localhost_, create two files:
+* _webrpc-test-client.xml_ 
+* _webrpc-test-server.xml_
+
+Add the following to the first file:
+
+    <Context docBase="/Users/<username>/work/WebRPC/Client/JavaScript"/>
+
+Add the following to the second file:
+
+    <Context docBase="/Users/<username>/work/WebRPC/Server/Java/webrpc-test/webrpc-test-1.0.war"/>
