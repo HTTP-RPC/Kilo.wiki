@@ -8,6 +8,6 @@ For additional information, including examples, please visit my blog:
 
 https://gkbrown.wordpress.com
 
-Also, if you like WebRPC, please take a look at my other project, MarkupKit:
+Also, if you like WebRPC, please check out my other project, MarkupKit:
 
 https://github.com/gk-brown/MarkupKit
