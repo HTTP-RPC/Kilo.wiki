@@ -4,6 +4,7 @@ For additional information, including examples, please visit my blog:
 
 * [A Quick Introduction to WebRPC](https://gkbrown.wordpress.com/2015/08/25/introducing-webrpc/)
 * [A Practical Example Using MarkupKit and WebRPC](https://gkbrown.wordpress.com/2015/09/08/a-practical-example-using-markupkit-and-webrpc/)
+* [A Practical Example Using WebRPC and Android](https://gkbrown.wordpress.com/2015/10/06/a-practical-example-using-webrpc-and-android/)
 
 Since GitHub doesn't currently support discussion forums, please feel free to email me with questions or comments: 
 
