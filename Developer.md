@@ -14,7 +14,7 @@
 # SSL Configuration
 In _$CATALINA_HOME/conf_, run the following (specifying "password" as the password):
 
-    keytool -selfcert -alias tomcat -dname "CN=localhost, OU=Vellum, O=<full name>, L=<city>, ST=<state>, C=<country>" -keyalg RSA -keysize 2048 -validity 3650 -genkey -keystore tomcat.keystore
+    keytool -selfcert -alias tomcat -dname "CN=localhost, OU=<organization>, O=<full name>, L=<city>, ST=<state>, C=<country>" -keyalg RSA -keysize 2048 -validity 3650 -genkey -keystore tomcat.keystore
 
 Uncomment the SSL Connector element in _$CATALINA_HOME/conf/server.xml_ and add the following attributes: 
 
@@ -24,13 +24,13 @@ Uncomment role and user information in _$CATALINA_HOME/conf/tomcat-users.xml_.
 
 # Server Configuration
 In _$CATALINA_HOME/conf/Catalina/localhost_, create two files:
-* _webrpc-test-client.xml_ 
-* _webrpc-test-server.xml_
+* _httprpc-test-client.xml_ 
+* _httprpc-test-server.xml_
 
 Add the following to the first file:
 
-    <Context docBase="/Users/<username>/work/WebRPC/Client/JavaScript"/>
+    <Context docBase="/Users/<username>/work/HTTP-RPC/Client/JavaScript"/>
 
 Add the following to the second file:
 
-    <Context docBase="/Users/<username>/work/WebRPC/Server/Java/webrpc-test/webrpc-test-1.0.war"/>
+    <Context docBase="/Users/<username>/work/HTTP-RPC/Server/Java/httprpc-server-test/httprpc-server-test-1.0.war"/>
