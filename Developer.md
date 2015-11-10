@@ -24,8 +24,8 @@ Uncomment role and user information in _$CATALINA_HOME/conf/tomcat-users.xml_.
 
 # Server Configuration
 In _$CATALINA_HOME/conf/Catalina/localhost_, create two files:
-* _httprpc-test-client.xml_ 
-* _httprpc-test-server.xml_
+* _httprpc-client-test.xml_ 
+* _httprpc-server-test.xml_
 
 Add the following to the first file:
 
