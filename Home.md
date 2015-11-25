@@ -1,15 +1,7 @@
 Welcome to the HTTP-RPC wiki!
 
-Since GitHub doesn't currently support discussion forums, feel free to email me with any questions or comments: 
+Since GitHub doesn't currently support discussion forums, feel free to [email](mailto:gk_brown@verizon.net) me with any questions or comments. Alternatively, you can post a question on [Stack Overflow](http://stackoverflow.com) with the tag "httprpc":
 
-gk_brown@verizon.net
-
-Alternatively, you can post a question on Stack Overflow with the tag "httprpc". I'll check the following URL regularly to make sure I follow up with a response.
-
-http://stackoverflow.com/questions/tagged/httprpc
+[http://stackoverflow.com/questions/tagged/httprpc](http://stackoverflow.com/questions/tagged/httprpc)
 
 Contributions are welcome! Please see the [issue list](https://github.com/gk-brown/HTTP-RPC/issues) for current bug fix and enhancement requests.
-
-Also, if you like HTTP-RPC, please consider checking out my other project, MarkupKit:
-
-https://github.com/gk-brown/MarkupKit
