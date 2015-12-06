@@ -1,12 +1,14 @@
 Welcome to the HTTP-RPC wiki!
 
-For additional information, including examples, please see the following:
+Here you will find examples and additional information about HTTP-RPC.
 
-[Introducing HTTP-RPC](http://gkbrown.org/2015/08/25/introducing-webrpc/)
+For a demonstration of how HTTP-RPC can be used to implement a complete, cross-platform mobile application, please see the following:
 
 [A Practical Example using MarkupKit and HTTP-RPC](http://gkbrown.org/2015/09/08/a-practical-example-using-markupkit-and-webrpc/)
 
 [A Practical Example using HTTP-RPC and Android](http://gkbrown.org/2015/10/06/a-practical-example-using-webrpc-and-android/)
+
+For an overview of using the `Parameters` class to simplify JDBC query execution, see the following:
 
 [HTTP-RPC Parameters Class](http://gkbrown.org/2015/11/27/parameters-class/)
 
