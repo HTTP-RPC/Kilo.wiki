@@ -8,6 +8,8 @@ For a demonstration of how HTTP-RPC can be used to implement a complete, cross-p
 
 [A Practical Example using HTTP-RPC and Android](http://gkbrown.org/2015/10/06/a-practical-example-using-webrpc-and-android/)
 
+[A Complete Example Using MarkupKit, HTTP-RPC, and MySQL](http://gkbrown.org/2016/02/11/a-complete-example-using-markupkit-http-rpc-and-mysql/)
+
 For an overview of using the `Parameters` class to simplify JDBC query execution, see the following:
 
 [HTTP-RPC Parameters Class](http://gkbrown.org/2015/11/27/parameters-class/)
