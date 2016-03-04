@@ -18,6 +18,6 @@ The compiled iOS framework is a universal binary. Please see this article for in
 
 http://gkbrown.org/2015/12/17/creating-a-universal-ios-framework-in-xcode-7/
 
-Since GitHub doesn't currently support discussion forums, feel free to [email](mailto:gk_brown@verizon.net) me with any questions or comments. Alternatively, you can post a question on [Stack Overflow](http://stackoverflow.com) with the tag "[httprpc](http://stackoverflow.com/questions/tagged/httprpc)".
+For questions and general discussion, please visit the [HTTP-RPC](https://disqus.com/home/channel/httprpc/) channel on Disqus. Alternatively, you can post a question on [Stack Overflow](http://stackoverflow.com) with the tag "[httprpc](http://stackoverflow.com/questions/tagged/httprpc)".
 
 Contributions are welcome! Please see the [issue list](https://github.com/gk-brown/HTTP-RPC/issues) for current bug fix and enhancement requests.
