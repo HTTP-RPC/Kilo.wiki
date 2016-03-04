@@ -23,14 +23,7 @@ Uncomment the SSL Connector element in _$CATALINA_HOME/conf/server.xml_ and add 
 Uncomment role and user information in _$CATALINA_HOME/conf/tomcat-users.xml_.
 
 # Server Configuration
-In _$CATALINA_HOME/conf/Catalina/localhost_, create two files:
-* _httprpc-client-test.xml_ 
-* _httprpc-server-test.xml_
+In _$CATALINA_HOME/webapps_, create symbolic links to web archives:
 
-Add the following to the first file:
-
-    <Context docBase="/Users/<username>/work/HTTP-RPC/Client/JavaScript"/>
-
-Add the following to the second file:
-
-    <Context docBase="/Users/<username>/work/HTTP-RPC/Server/Java/httprpc-server-test/httprpc-server-test-1.0.war"/>
+    ln -s /Users/<username>/work/HTTP-RPC/Client/JavaScript ./httprpc-client-test
+    ln -s /Users/<username>/work/HTTP-RPC/Server/Java/httprpc-server-test/httprpc-server-test.war .
