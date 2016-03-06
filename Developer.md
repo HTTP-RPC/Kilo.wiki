@@ -27,3 +27,5 @@ In _$CATALINA_HOME/webapps_, create symbolic links to web archives:
 
     ln -s /Users/<username>/work/HTTP-RPC/Client/JavaScript ./httprpc-client-test
     ln -s /Users/<username>/work/HTTP-RPC/Server/Java/httprpc-server-test/httprpc-server-test.war .
+
+In _$CATALINA_HOME/conf/server.xml_, set to `unpackWARs="false"` for "localhost".
