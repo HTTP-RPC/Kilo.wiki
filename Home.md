@@ -12,6 +12,10 @@ For a complete example of a database-driven mobile application built using HTTP-
 
 [A Complete Example Using MarkupKit, HTTP-RPC, and MySQL](http://gkbrown.org/2016/02/11/a-complete-example-using-markupkit-http-rpc-and-mysql/)
 
+For an example of how templates written using the Ctemplate system (aka Mustache) can be used to transform the output of HTTP-RPC web services into markup suitable for presentation in a web browser, see the following:
+
+[Using Templates to Transform Web Service Results into Markup](http://gkbrown.org/2016/03/04/using-templates-to-transform-web-service-results-into-markup/)
+
 For complete project documentation, please see the [README](https://github.com/gk-brown/HTTP-RPC/blob/master/README.md).
 
 The compiled iOS framework is a universal binary. Please see this article for instructions on how to trim the binary prior to submission to the App Store:
