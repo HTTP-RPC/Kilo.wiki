@@ -1,4 +1,5 @@
 # System Requirements
+* Java 8 or later
 * Apache Ant 1.9.4 or later
 * Apache Tomcat 8.0.15 or later
 
