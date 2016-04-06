@@ -1,4 +1,4 @@
-For questions and general discussion, please visit the [HTTP-RPC](https://disqus.com/home/channel/httprpc/) channel on Disqus. Alternatively, you can post a question on [Stack Overflow](http://stackoverflow.com) with the tag "[httprpc](http://stackoverflow.com/questions/tagged/httprpc)".
+For questions and general discussion, please visit the [HTTP-RPC](https://disqus.com/home/channel/httprpc/) channel on [Disqus](https://disqus.com). Alternatively, you can post a question on [Stack Overflow](http://stackoverflow.com) with the tag "[httprpc](http://stackoverflow.com/questions/tagged/httprpc)".
 
 ## Examples and Documentation
 For a demonstration of how HTTP-RPC can be used to implement a complete, cross-platform mobile application, see the following:
