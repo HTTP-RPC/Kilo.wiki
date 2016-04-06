@@ -15,11 +15,7 @@ For an example of how templates written using the Ctemplate system (aka Mustache
 
 [Using Templates to Transform Web Service Results into Markup](http://gkbrown.org/2016/03/04/using-templates-to-transform-web-service-results-into-markup/)
 
-For complete project documentation, please see the [README](https://github.com/gk-brown/HTTP-RPC/blob/master/README.md).
-
-The compiled iOS framework is a universal binary. Please see this article for instructions on how to trim the binary prior to submission to the App Store:
-
-http://gkbrown.org/2015/12/17/creating-a-universal-ios-framework-in-xcode-7/
+For full project documentation, please see the [README](https://github.com/gk-brown/HTTP-RPC/blob/master/README.md).
 
 ## Deployment
 The compiled iOS framework is a universal binary. Please see this article for instructions on how to trim the binary prior to submission to the App Store:
