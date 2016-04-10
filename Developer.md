@@ -2,6 +2,8 @@
 * Java 8 or later
 * Apache Ant 1.9.4 or later
 * Apache Tomcat 8.0.15 or later
+* Xcode 7.3 or later
+* Android Studio 1.3.1 or later
 
 # Shell Configuration
     export JDK_8=/Library/Java/JavaVirtualMachines/jdk1.8.0_45.jdk/Contents/Home
