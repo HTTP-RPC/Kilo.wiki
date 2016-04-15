@@ -7,6 +7,7 @@ The [web service](https://github.com/gk-brown/HTTP-RPC/blob/master/Server/Java/h
     public void addNote(String message) { ... }
     public void deleteNote(int id) { ... }
 
+    @Template("note_list.html")
     public List<Map<String, ?>> listNotes() { ... }
 
 Note data is returned as JSON:
@@ -23,6 +24,8 @@ Note data is returned as JSON:
         "message": "Test note #2"
       }
     ]
+
+A [template](https://github.com/gk-brown/HTTP-RPC/blob/master/Server/Java/httprpc-server-demo/src/org/httprpc/demo/note_list.html) is provided to transform results into HTML.
 
 ## iOS Client Application
 
