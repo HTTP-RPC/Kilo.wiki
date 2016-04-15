@@ -36,7 +36,9 @@ The [Android client](https://github.com/gk-brown/HTTP-RPC/tree/master/Client/Jav
 
 [[Demo-Android1.png]]&nbsp;[[Demo-Android2.png]]
 
-## See Also
+## Further Reading
+
+See also:
 
 [A Practical Example Using MarkupKit and HTTP-RPC](https://gkbrown.org/2015/09/08/a-practical-example-using-markupkit-and-webrpc/)
 
