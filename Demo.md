@@ -24,7 +24,7 @@ Note data is returned as JSON:
       }
     ]
 
-[Service Source Code](https://github.com/gk-brown/HTTP-RPC/tree/master/Server/Java/httprpc-server-demo/src/org/httprpc/demo)
+[NoteService.java](https://github.com/gk-brown/HTTP-RPC/blob/master/Server/Java/httprpc-server-demo/src/org/httprpc/demo/NoteService.java)
 
 ## iOS Client Application
 
