@@ -1,6 +1,8 @@
-Simple distributed application implemented using HTTP-RPC. The service maintains a list of notes that are managed by remote clients.
+Simple distributed application implemented using HTTP-RPC.
 
 ## Service Implementation
+
+The service maintains a list of notes that are managed by remote clients:
 
     public void addNote(String message) { ... }
     public void deleteNote(int id) { ... }
@@ -35,4 +37,3 @@ Note data is returned as JSON:
 [[Demo-Android1.png]]&nbsp;[[Demo-Android2.png]]
 
 [Source Code](https://github.com/gk-brown/HTTP-RPC/tree/master/Client/Java/httprpc-client-demo-android)
-
