@@ -24,7 +24,7 @@ Note data is returned as JSON:
       }
     ]
 
-[Service Implementation Source Code](https://github.com/gk-brown/HTTP-RPC/tree/master/Server/Java/httprpc-server-demo)
+[Service Source Code](https://github.com/gk-brown/HTTP-RPC/tree/master/Server/Java/httprpc-server-demo/src/org/httprpc/demo)
 
 ## iOS Client Application
 
