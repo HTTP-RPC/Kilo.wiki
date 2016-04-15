@@ -24,16 +24,20 @@ Note data is returned as JSON:
       }
     ]
 
-[Source Code](https://github.com/gk-brown/HTTP-RPC/tree/master/Server/Java/httprpc-server-demo)
+[Service Implementation Source Code](https://github.com/gk-brown/HTTP-RPC/tree/master/Server/Java/httprpc-server-demo)
 
 ## iOS Client Application
 
+The iOS client allows users to manage notes from an iOS device:
+
 [[Demo-iOS1.png]]&nbsp;[[Demo-iOS2.png]]
 
-[Source Code](https://github.com/gk-brown/HTTP-RPC/tree/master/Client/Objective-C/HTTPRPCDemo)
+[iOS Client Source Code](https://github.com/gk-brown/HTTP-RPC/tree/master/Client/Objective-C/HTTPRPCDemo)
 
 ## Android Client Application
 
+The Android client allows users to manage notes from an Android device:
+
 [[Demo-Android1.png]]&nbsp;[[Demo-Android2.png]]
 
-[Source Code](https://github.com/gk-brown/HTTP-RPC/tree/master/Client/Java/httprpc-client-demo-android)
+[Android Client Source Code](https://github.com/gk-brown/HTTP-RPC/tree/master/Client/Java/httprpc-client-demo-android)
