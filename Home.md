@@ -2,8 +2,6 @@ HTTP-RPC is a mechanism for executing remote procedure calls via HTTP. It combin
 
 For more information, please see the following:
 
-For more information, please see the following:
-
 * [[Demo]] - Simple distributed application implemented using HTTP-RPC
 * [[Examples]] - Code samples demonstrating common use cases
 * [[Deployment]] - Guide to deploying HTTP-RPC-based applications
