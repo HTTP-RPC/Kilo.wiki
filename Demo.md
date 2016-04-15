@@ -1,4 +1,6 @@
-Simple distributed application implemented using HTTP-RPC. The service maintains a list of notes that are managed by remote clients:
+Simple distributed application implemented using HTTP-RPC. The service maintains a list of notes that are managed by remote clients.
+
+## Service Implementation
 
     public void addNote(String message) { ... }
     public void deleteNote(int id) { ... }
@@ -20,13 +22,17 @@ Note data is returned as JSON:
       }
     ]
 
-[Service Implementation](https://github.com/gk-brown/HTTP-RPC/tree/master/Server/Java/httprpc-server-demo)
+[Source Code](https://github.com/gk-brown/HTTP-RPC/tree/master/Server/Java/httprpc-server-demo)
+
+## iOS Client Application
 
 [[Demo-iOS1.png]]&nbsp;[[Demo-iOS2.png]]
 
-[iOS Client Application](https://github.com/gk-brown/HTTP-RPC/tree/master/Client/Objective-C/HTTPRPCDemo)
+[Source Code](https://github.com/gk-brown/HTTP-RPC/tree/master/Client/Objective-C/HTTPRPCDemo)
+
+## Android Client Application
 
 [[Demo-Android1.png]]&nbsp;[[Demo-Android2.png]]
 
-[Android Client Application](https://github.com/gk-brown/HTTP-RPC/tree/master/Client/Java/httprpc-client-demo-android)
+[Source Code](https://github.com/gk-brown/HTTP-RPC/tree/master/Client/Java/httprpc-client-demo-android)
 
