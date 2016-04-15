@@ -34,7 +34,7 @@ A [template](https://github.com/gk-brown/HTTP-RPC/blob/master/Server/Java/httprp
 
 ## Hibernate Example
 
-Simple [web service](https://github.com/gk-brown/HTTP-RPC/blob/master/Server/Java/httprpc-server-examples/src/org/httprpc/examples/hibernate/EventService.java) implemented using Hibernate. The service is based on the content of the [Hibernate tutorial](https://docs.jboss.org/hibernate/orm/5.0/quickstart/html). It allows a user to manage a simple event database:
+Simple [web service](https://github.com/gk-brown/HTTP-RPC/blob/master/Server/Java/httprpc-server-examples/src/org/httprpc/examples/hibernate/EventService.java) implemented using Hibernate. The service is based on the content of the [Hibernate tutorial](https://docs.jboss.org/hibernate/orm/5.0/quickstart/html). It allows a user to manage a simple database of events:
 
     public void createEvent(String title) { ... }
 
