@@ -1,7 +1,6 @@
 Code samples demonstrating common use cases.
 
 ## MySQL Example
-
 Simple [web service](https://github.com/gk-brown/HTTP-RPC/blob/master/Server/Java/httprpc-server-examples/src/org/httprpc/examples/mysql/PetService.java) implemented using MySQL. The service is based on the content of the [MySQL tutorial](http://dev.mysql.com/doc/refman/5.7/en/tutorial.html). It allows a user to search a database of pets by owner name:
 
     @Template("pet_search.html")
@@ -33,7 +32,6 @@ Results are returned as JSON:
 A [template](https://github.com/gk-brown/HTTP-RPC/blob/master/Server/Java/httprpc-server-examples/src/org/httprpc/examples/mysql/pet_search.html) is provided to transform results into HTML.
 
 ## Hibernate Example
-
 Simple [web service](https://github.com/gk-brown/HTTP-RPC/blob/master/Server/Java/httprpc-server-examples/src/org/httprpc/examples/hibernate/EventService.java) implemented using Hibernate. The service is based on the content of the [Hibernate tutorial](https://docs.jboss.org/hibernate/orm/5.0/quickstart/html). It allows a user to manage a simple database of events:
 
     public void createEvent(String title) { ... }
@@ -64,7 +62,6 @@ Results are returned as JSON:
 A [template](https://github.com/gk-brown/HTTP-RPC/blob/master/Server/Java/httprpc-server-examples/src/org/httprpc/examples/hibernate/events.html) is provided to transform results into HTML.
 
 ## MongoDB Example
-
 Simple [web service](https://github.com/gk-brown/HTTP-RPC/blob/master/Server/Java/httprpc-server-examples/src/org/httprpc/examples/mongodb/RestaurantService.java) implemented using MongoDB. The service is based on the content of the [MongoDB tutorial](https://docs.mongodb.org/getting-started/java/). It allows a user to search a database of restaurants by zip code:
 
     @Template("restaurant_search.html")
