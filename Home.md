@@ -6,4 +6,6 @@ For more information, please see the following:
 * [[Examples]] - Code samples demonstrating common use cases
 * [[Deployment]] - Guide to deploying HTTP-RPC-based applications
 
-For complete project documentation, see the [README](https://github.com/gk-brown/HTTP-RPC/blob/master/README.md). Please feel free to [email](mailto:gk_brown@verizon.net?subject=HTTP-RPC Question) me with any questions or comments.
+For complete project documentation, see the [README](https://github.com/gk-brown/HTTP-RPC/blob/master/README.md). 
+
+Please feel free to [email](mailto:gk_brown@verizon.net?subject=HTTP-RPC Question) me with any questions or comments.
