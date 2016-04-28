@@ -121,4 +121,6 @@ A [template](https://github.com/gk-brown/HTTP-RPC/blob/master/Server/Java/httprp
 ## Additional Examples
 [A Practical Example Using MarkupKit and HTTP-RPC](https://gkbrown.org/2015/09/08/a-practical-example-using-markupkit-and-webrpc/)
 
+[A Practical Example Using HTTP-RPC and Android](https://gkbrown.org/2015/10/06/a-practical-example-using-webrpc-and-android/)
+
 [A Complete Example Using MarkupKit, HTTP-RPC, and MySQL](https://gkbrown.org/2016/02/11/a-complete-example-using-markupkit-http-rpc-and-mysql/)
