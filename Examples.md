@@ -117,3 +117,8 @@ Results are returned as JSON:
     ]
 
 A [template](https://github.com/gk-brown/HTTP-RPC/blob/master/Server/Java/httprpc-server-examples/src/org/httprpc/examples/mongodb/restaurant_search.html) is provided to transform results into HTML.
+
+## Additional Examples
+[A Practical Example Using MarkupKit and HTTP-RPC](https://gkbrown.org/2015/09/08/a-practical-example-using-markupkit-and-webrpc/)
+
+[A Complete Example Using MarkupKit, HTTP-RPC, and MySQL](https://gkbrown.org/2016/02/11/a-complete-example-using-markupkit-http-rpc-and-mysql/)
