@@ -1,8 +1,8 @@
-HTTP-RPC is a mechanism for executing remote procedure calls via HTTP. It combines the flexibility of SOAP with the simplicity of REST, allowing callers to invoke arbitrary operations on a remote endpoint using human-readable URLs and JSON rather than complex XML messages and descriptors.
+HTTP-RPC is a framework for simplifying development of REST-based applications. It allows developers to publish and interact with HTTP-based web services using a convenient, RPC-like interface while preserving fundamental REST concepts such as statelessness and uniform resource access.
 
 For more information, please see the following:
 
-* [[Demo]] - Simple distributed application implemented using HTTP-RPC
+* [[Demo]] - Simple demo application implemented using HTTP-RPC
 * [[Examples]] - Code samples demonstrating common use cases
 * [[Deployment]] - Guide to deploying HTTP-RPC-based applications
 

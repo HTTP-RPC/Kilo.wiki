@@ -3,10 +3,10 @@ Code samples demonstrating common use cases.
 ## MySQL Example
 Simple [web service](https://github.com/gk-brown/HTTP-RPC/blob/master/Server/Java/httprpc-server-examples/src/org/httprpc/examples/mysql/PetService.java) implemented using MySQL. The service is based on the content of the [MySQL tutorial](http://dev.mysql.com/doc/refman/5.7/en/tutorial.html). It allows a user to search a database of pets by owner name:
 
-    @Template("pet_search.html")
-    public ResultSetAdapter searchPets(String owner) throws SQLException, IOException { ... }
+    @RPC(method="GET")
+    public ResultSetAdapter getPets(String owner) throws SQLException, IOException { ... }
     
-Results are returned as JSON:
+Results are returned as follows:
 
     [
       {
@@ -29,17 +29,16 @@ Results are returned as JSON:
       }
     ]
 
-A [template](https://github.com/gk-brown/HTTP-RPC/blob/master/Server/Java/httprpc-server-examples/src/org/httprpc/examples/mysql/pet_search.html) is provided to transform results into HTML.
-
 ## Hibernate Example
 Simple [web service](https://github.com/gk-brown/HTTP-RPC/blob/master/Server/Java/httprpc-server-examples/src/org/httprpc/examples/hibernate/EventService.java) implemented using Hibernate. The service is based on the content of the [Hibernate tutorial](https://docs.jboss.org/hibernate/orm/5.0/quickstart/html). It allows a user to manage a simple database of events:
 
-    public void createEvent(String title) { ... }
+    @RPC(method="POST")
+    public void addEvent(String title) { ... }
 
-    @Template("events.html")
-    public List<Map<String, Object>> getEvents() { ... }
+    @RPC(method="GET")
+    public List<Map<String, ?>> getEvents() { ... }
 
-Results are returned as JSON:
+Results are returned as follows:
 
     [
       {
@@ -59,15 +58,13 @@ Results are returned as JSON:
       }
     ]
 
-A [template](https://github.com/gk-brown/HTTP-RPC/blob/master/Server/Java/httprpc-server-examples/src/org/httprpc/examples/hibernate/events.html) is provided to transform results into HTML.
-
 ## MongoDB Example
 Simple [web service](https://github.com/gk-brown/HTTP-RPC/blob/master/Server/Java/httprpc-server-examples/src/org/httprpc/examples/mongodb/RestaurantService.java) implemented using MongoDB. The service is based on the content of the [MongoDB tutorial](https://docs.mongodb.org/getting-started/java/). It allows a user to search a database of restaurants by zip code:
 
-    @Template("restaurant_search.html")
-    public IteratorAdapter searchRestaurants(String zipCode) { ... }
+    @RPC(method="GET")
+    public IteratorAdapter getRestaurants(String zipCode) { ... }
 
-Results are returned as JSON:
+Results are returned as follows:
 
     [
       {
@@ -115,12 +112,3 @@ Results are returned as JSON:
       },
       ...
     ]
-
-A [template](https://github.com/gk-brown/HTTP-RPC/blob/master/Server/Java/httprpc-server-examples/src/org/httprpc/examples/mongodb/restaurant_search.html) is provided to transform results into HTML.
-
-## Additional Examples
-[A Practical Example Using MarkupKit and HTTP-RPC](https://gkbrown.org/2015/09/08/a-practical-example-using-markupkit-and-webrpc/)
-
-[A Practical Example Using HTTP-RPC and Android](https://gkbrown.org/2015/10/06/a-practical-example-using-webrpc-and-android/)
-
-[A Complete Example Using MarkupKit, HTTP-RPC, and MySQL](https://gkbrown.org/2016/02/11/a-complete-example-using-markupkit-http-rpc-and-mysql/)

@@ -1,14 +1,17 @@
-Simple distributed application implemented using HTTP-RPC.
+Simple demo application implemented using HTTP-RPC.
 
 ## Service Implementation
 The [web service](https://github.com/gk-brown/HTTP-RPC/blob/master/Server/Java/httprpc-server-demo/src/org/httprpc/demo/NoteService.java) maintains a list of notes that are managed by remote clients:
 
     public class NoteService extends WebService {
+        @RPC(method="POST")
         public void addNote(String message) { ... }
+
+        @RPC(method="DELETE")
         public void deleteNote(int id) { ... }
     
-        @Template("note_list.html")
-        public List<Map<String, ?>> listNotes() { ... }
+        @RPC(method="GET")
+        public List<Map<String, ?>> getNotes() { ... }
     }
 
 Note data is returned as JSON:
@@ -25,8 +28,6 @@ Note data is returned as JSON:
         "message": "Test note #2"
       }
     ]
-
-A [template](https://github.com/gk-brown/HTTP-RPC/blob/master/Server/Java/httprpc-server-demo/src/org/httprpc/demo/note_list.html) is provided to transform results into HTML.
 
 ## iOS Client Application
 The [iOS client](https://github.com/gk-brown/HTTP-RPC/tree/master/Client/Objective-C/HTTPRPCDemo) allows users to manage notes from an iOS device:
