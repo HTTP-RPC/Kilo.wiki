@@ -14,7 +14,7 @@ The [web service](https://github.com/gk-brown/HTTP-RPC/blob/master/Server/Java/h
         public List<Map<String, ?>> getNotes() { ... }
     }
 
-Note data is returned as JSON:
+Note data is returned as follows:
 
     [
       {
