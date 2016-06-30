@@ -35,7 +35,7 @@
 			}
 		]
 
-* If a GET on a collection resource should not return complete elements (for example, if the elements themselves are large):
+* If a GET on a collection resource should not return complete elements (for example, if the data structures representing the elements themselves are large):
 	* Name the collection using the singular form:
 
 			POST /contact
