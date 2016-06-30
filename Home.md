@@ -5,6 +5,7 @@ For more information, please see the following:
 * [[Demo]] - Simple demo application implemented using HTTP-RPC
 * [[Examples]] - Code samples demonstrating common use cases
 * [[Deployment]] - Guide to deploying HTTP-RPC-based applications
+* [[Resource Naming]] - Suggestions for naming resources
 
 For complete project documentation, see the [README](https://github.com/gk-brown/HTTP-RPC/blob/master/README.md). 
 
