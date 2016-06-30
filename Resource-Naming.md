@@ -1,5 +1,3 @@
-# Resource Naming
-
 * Use nouns for resource names; the HTTP method represents the verb or action, and the resource represents the target of that action
 
 * Name non-collection resources using the singular form:
