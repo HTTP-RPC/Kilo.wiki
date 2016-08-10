@@ -1,5 +1,9 @@
 Articles about HTTP-RPC.
 
+* ["Named Parameters in JDBC Queries"](https://gkbrown.org/2016/08/09/parameterized-jdbc-queries/), 8/9/2016
+
+    Discusses HTTP-RPC's support for executing database queries with named parameters.
+
 * ["A Practical Example Using MarkupKit and HTTP-RPC"](https://dzone.com/articles/a-practical-example-using-markupkit-andhttp-rpc), 7/19/2016
     
     Demonstrates how MarkupKit and HTTP-RPC can be used together to implement a complete RESTful application.
