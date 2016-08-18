@@ -2,7 +2,6 @@
 * [[Demo]]
 * [[Examples]]
 * [[Deployment]]
-* [[Resource Naming]]
 * [[Articles]]
 
 - - -
