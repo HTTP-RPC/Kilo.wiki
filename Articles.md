@@ -1,5 +1,9 @@
 Articles about HTTP-RPC.
 
+* ["Efficiently Transforming JDBC Query Results to JSON"](https://gkbrown.org/2016/08/26/efficiently-transforming-jdbc-query-results-to-json/), 8/26/2016
+
+    Introduces HTTP-RPC's support for streaming JDBC query results as JSON.
+
 * ["Named Parameters in JDBC Queries"](https://gkbrown.org/2016/08/09/parameterized-jdbc-queries/), 8/9/2016
 
     Discusses HTTP-RPC's support for executing database queries with named parameters.
