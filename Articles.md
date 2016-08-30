@@ -1,5 +1,9 @@
 Articles about HTTP-RPC.
 
+* ["Creating a Simple iOS REST Client Using HTTP-RPC"](https://gkbrown.org/2016/08/30/creating-a-simple-ios-rest-client-using-http-rpc/), 8/30/2016
+
+    Provides an example of using HTTP-RPC's iOS client library to invoke some simple REST APIs.
+
 * ["Efficiently Transforming JDBC Query Results to JSON"](https://gkbrown.org/2016/08/26/efficiently-transforming-jdbc-query-results-to-json/), 8/26/2016
 
     Introduces HTTP-RPC's support for streaming JDBC query results as JSON.
