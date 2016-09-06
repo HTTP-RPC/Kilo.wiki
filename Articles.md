@@ -1,5 +1,9 @@
 Articles about HTTP-RPC.
 
+* ["Creating a Simple Java REST Service Using HTTP-RPC"](https://gkbrown.org/2016/09/04/creating-a-simple-java-rest-service-using-http-rpc/), 9/4/2016
+
+    Provides an example of using HTTP-RPC's Java server library to create a simple CRUD service.
+
 * ["Using Templates to Transform Web Service Results into Markup"](https://www.infoq.com/articles/templates-with-http-rpc-java/), 8/31/2016
 
     Describes how templates can be used to transform the output of HTTP-RPC web services into HTML and other formats
