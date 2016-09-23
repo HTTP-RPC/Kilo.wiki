@@ -9,4 +9,4 @@ For more information, please see the following:
 
 For complete project documentation, see the [README](https://github.com/gk-brown/HTTP-RPC/blob/master/README.md). 
 
-Please feel free to [email](mailto:gk_brown@verizon.net?subject=HTTP-RPC) me with any questions or comments.
+Please feel free to [email](mailto:gk_brown@verizon.net?subject=HTTP-RPC) me with any questions or comments, or visit the [HTTP-RPC](https://gitter.im/HTTP-RPC/Lobby) channel on Gitter.
