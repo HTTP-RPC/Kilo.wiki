@@ -1,9 +1,8 @@
-HTTP-RPC is an open-source framework for simplifying development of REST-based applications. It allows developers to create and access HTTP-based web services using a convenient, RPC-like metaphor while preserving fundamental REST principles such as statelessness and uniform resource access.
+HTTP-RPC is an open-source framework for simplifying development of REST applications. It allows developers to access REST-based web services using a convenient, RPC-like metaphor while preserving fundamental REST principles such as statelessness and uniform resource access.
 
 For more information, please see the following:
 
 * [[Demo]] - Simple demo application implemented using HTTP-RPC
-* [[Examples]] - Code samples demonstrating common use cases
 * [[Deployment]] - Guide to deploying HTTP-RPC-based applications
 * [[Articles]] - Articles about HTTP-RPC
 
