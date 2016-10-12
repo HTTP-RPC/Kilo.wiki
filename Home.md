@@ -1,29 +1,11 @@
-JTemplate is an open-source implementation of the [CTemplate](https://github.com/OlafvdSpek/ctemplate) templating system in Java.
+HTTP-RPC is an open-source framework for simplifying development of REST applications. It allows developers to access REST-based web services using a convenient, RPC-like metaphor while preserving fundamental REST principles such as statelessness and uniform resource access.
 
-For more information, please see the examples below. For complete project documentation, see the [README](https://github.com/gk-brown/JTemplate/blob/master/README.md). 
+For more information, please see the following:
 
-Please feel free to [email](mailto:gk_brown@verizon.net?subject=JTemplate) me with any questions or comments.
+* [[Demo]] - Simple demo application implemented using HTTP-RPC
+* [[Deployment]] - Guide to deploying HTTP-RPC-based applications
+* [[Articles]] - Articles about HTTP-RPC
 
-## MySQL Example
-Simple [web service](https://github.com/gk-brown/JTemplate/blob/master/jtemplate-examples/src/org/jtemplate/examples/mysql/PetServlet.java) implemented using MySQL. The service is based on the content of the [MySQL tutorial](http://dev.mysql.com/doc/refman/5.7/en/tutorial.html) and allows a user to search a database of pets by owner name. Templates are provided to transform results into CSV, HTML, JSON, and XML:
+For complete project documentation, see the [README](https://github.com/gk-brown/HTTP-RPC/blob/master/README.md). 
 
-* [pets.csv](https://github.com/gk-brown/JTemplate/blob/master/jtemplate-examples/src/org/jtemplate/examples/mysql/pets.csv)
-* [pets.html](https://github.com/gk-brown/JTemplate/blob/master/jtemplate-examples/src/org/jtemplate/examples/mysql/pets.html)
-* [pets.json](https://github.com/gk-brown/JTemplate/blob/master/jtemplate-examples/src/org/jtemplate/examples/mysql/pets.json)
-* [pets.xml](https://github.com/gk-brown/JTemplate/blob/master/jtemplate-examples/src/org/jtemplate/examples/mysql/pets.xml)
-
-## Hibernate Example
-Simple [web service](https://github.com/gk-brown/JTemplate/blob/master/jtemplate-examples/src/org/jtemplate/examples/hibernate/EventServlet.java) implemented using Hibernate. The service is based on the content of the [Hibernate tutorial](https://docs.jboss.org/hibernate/orm/5.0/quickstart/html) and allows a user to manage a simple database of events. Templates are provided to transform results into CSV, HTML, JSON, and XML:
-
-* [events.csv](https://github.com/gk-brown/JTemplate/blob/master/jtemplate-examples/src/org/jtemplate/examples/hibernate/events.csv)
-* [events.html](https://github.com/gk-brown/JTemplate/blob/master/jtemplate-examples/src/org/jtemplate/examples/hibernate/events.html)
-* [events.json](https://github.com/gk-brown/JTemplate/blob/master/jtemplate-examples/src/org/jtemplate/examples/hibernate/events.json)
-* [events.xml](https://github.com/gk-brown/JTemplate/blob/master/jtemplate-examples/src/org/jtemplate/examples/hibernate/events.xml)
-
-## MongoDB Example
-Simple [web service](https://github.com/gk-brown/JTemplate/blob/master/jtemplate-examples/src/org/jtemplate/examples/mongodb/RestaurantServlet.java) implemented using MongoDB. The service is based on the content of the [MongoDB tutorial](https://docs.mongodb.org/getting-started/java/) and allows a user to search a database of restaurants by zip code. Templates are provided to transform results into CSV, HTML, JSON, and XML:
-
-* [restaurants.csv](https://github.com/gk-brown/JTemplate/blob/master/jtemplate-examples/src/org/jtemplate/examples/mongodb/restaurants.csv)
-* [restaurants.html](https://github.com/gk-brown/JTemplate/blob/master/jtemplate-examples/src/org/jtemplate/examples/mongodb/restaurants.html)
-* [restaurants.json](https://github.com/gk-brown/JTemplate/blob/master/jtemplate-examples/src/org/jtemplate/examples/mongodb/restaurants.json)
-* [restaurants.xml](https://github.com/gk-brown/JTemplate/blob/master/jtemplate-examples/src/org/jtemplate/examples/mongodb/restaurants.xml)
+Please feel free to [email](mailto:gk_brown@verizon.net?subject=HTTP-RPC) me with any questions or comments, or visit the [HTTP-RPC](https://gitter.im/HTTP-RPC/Lobby) channel on Gitter.
