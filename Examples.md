@@ -1,4 +1,4 @@
-Simple demo application implemented using HTTP-RPC.
+Practical example application implemented using HTTP-RPC.
 
 ## Service Implementation
 [JSONPlaceholder](https://jsonplaceholder.typicode.com) offers a collection of web services that simulate common REST operations on a variety of resource types such as "albums", "photos", and "users". For example, the following URL retrieves a JSON document containing a list of simulated user records:
