@@ -57,7 +57,7 @@ For example:
     ]
 
 ## Client Applications
-The sample applications presents two views. The first view displays a list of users, and the second a list of posts by the selected user.
+The sample application presents two views. The first view displays a list of users, and the second a list of posts by the selected user.
 
 ### iOS Client 
 
