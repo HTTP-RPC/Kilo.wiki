@@ -1,6 +1,6 @@
 * [[Home]]
 * [[Demo]]
-* [[Examples]]
+* [[Example]]
 * [[Deployment]]
 * [[Articles]]
 
