@@ -27,4 +27,4 @@ The compiled iOS client framework is a universal binary and must be "trimmed" pr
 
 * Create a new "Run Script" build phase after the "Embed Frameworks" phase
 * Rename the new build phase to "Trim Framework Executables" or similar (optional)
-* Invoke the script for each framework you want to trim (e.g. `${SRCROOT}/trim.sh HTTPRPC`)
+* Invoke the script for each framework you want to trim (e.g. `"${SRCROOT}/trim.sh" HTTPRPC`)
