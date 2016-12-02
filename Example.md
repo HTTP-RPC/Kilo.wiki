@@ -63,9 +63,9 @@ The sample application presents two views. The first view displays a list of use
 
 [[Example-iOS1.png]]&nbsp;[[Example-iOS2.png]]
 
-* [AppDelegate.swift](https://github.com/gk-brown/HTTP-RPC/blob/master/Client/Objective-C/HTTPRPCExample/AppDelegate.swift) - initializes service proxy
-* [UserViewController.swift](https://github.com/gk-brown/HTTP-RPC/blob/master/Client/Objective-C/HTTPRPCExample/UserViewController.swift) - presents list of users
-* [PostViewController.swift](https://github.com/gk-brown/HTTP-RPC/blob/master/Client/Objective-C/HTTPRPCExample/PostViewController.swift) - presents list of posts by selected user
+* [AppDelegate.swift](https://github.com/gk-brown/HTTP-RPC/blob/master/Client/Objective-C/HTTPRPC-iOS/HTTPRPCExample/AppDelegate.swift) - initializes service proxy
+* [UserViewController.swift](https://github.com/gk-brown/HTTP-RPC/blob/master/Client/Objective-C/HTTPRPC-iOS/HTTPRPCExample/UserViewController.swift) - presents list of users
+* [PostViewController.swift](https://github.com/gk-brown/HTTP-RPC/blob/master/Client/Objective-C/HTTPRPC-iOS/HTTPRPCExample/PostViewController.swift) - presents list of posts by selected user
 
 ## Android Client
 
