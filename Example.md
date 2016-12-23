@@ -72,5 +72,5 @@ The sample application presents two views. The first view displays a list of use
 [[Example-Android1.png]]&nbsp;[[Example-Android2.png]]
 
 * [ExampleApplication.java](https://github.com/gk-brown/HTTP-RPC/blob/master/Client/Java/httprpc-client-example/app/src/main/java/org/httprpc/example/ExampleApplication.java) - initializes service proxy
-* [MainActivity.java](https://github.com/gk-brown/HTTP-RPC/blob/master/Client/Java/httprpc-client-example/app/src/main/java/org/httprpc/example/MainActivity.java) - presents list of users
+* [UserActivity.java](https://github.com/gk-brown/HTTP-RPC/blob/master/Client/Java/httprpc-client-example/app/src/main/java/org/httprpc/example/UserActivity.java) - presents list of users
 * [PostActivity.java](https://github.com/gk-brown/HTTP-RPC/blob/master/Client/Java/httprpc-client-example/app/src/main/java/org/httprpc/example/PostActivity.java) - presents list of posts by selected user
