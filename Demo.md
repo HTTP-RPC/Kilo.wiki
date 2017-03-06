@@ -1,7 +1,7 @@
 Simple demo application implemented using HTTP-RPC.
 
 ## Service Implementation
-The [web service](https://github.com/gk-brown/HTTP-RPC/blob/master/Server/Java/httprpc-server/src/org/httprpc/demo/NoteServlet.java) maintains a simple list of notes that are managed by remote clients. Note data is returned as JSON:
+The [web service](https://github.com/gk-brown/HTTP-RPC/blob/master/Server/Java/httprpc-server/war/org/httprpc/demo/NoteServlet.java) maintains a simple list of notes that are managed by remote clients. Note data is returned as JSON:
 
     [
       {
