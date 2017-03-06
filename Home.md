@@ -3,8 +3,8 @@ HTTP-RPC is an open-source framework for simplifying development of REST applica
 For more information, please see the following:
 
 * [[Demo]] - Simple demo application implemented using HTTP-RPC
-* [[Client-Example]] - Practical client example implemented using HTTP-RPC
-* [[Server-Examples]] - Example REST services implemented using HTTP-RPC
+* [[Client Example]] - Practical client example implemented using HTTP-RPC
+* [[Server Examples]] - Example REST services implemented using HTTP-RPC
 * [[Deployment]] - Guide to deploying HTTP-RPC-based applications
 * [[Articles]] - Articles about HTTP-RPC
 

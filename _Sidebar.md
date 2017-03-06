@@ -1,7 +1,7 @@
 * [[Home]]
 * [[Demo]]
-* [[Client-Example]]
-* [[Server-Examples]]
+* [[Client Example]]
+* [[Server Examples]]
 * [[Deployment]]
 * [[Articles]]
 
