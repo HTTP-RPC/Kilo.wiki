@@ -1,5 +1,9 @@
 Articles about HTTP-RPC.
 
+* ["A Lightweight Alternative to JAX-RS"](https://gkbrown.org/2017/03/07/a-lightweight-alternative-to-jax-rs/), 3/7/2017
+
+    Introduces HTTP-RPC's support for implementing REST services in Java.
+    
 * ["Creating a Simple Android REST Client Using HTTP-RPC"](https://gkbrown.org/2016/12/23/creating-a-simple-android-rest-client-using-http-rpc/), 12/23/2016
 
     Provides an example of using HTTP-RPC's Java client library to invoke some simple REST APIs.
