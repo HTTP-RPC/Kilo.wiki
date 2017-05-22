@@ -1,5 +1,9 @@
 Articles about HTTP-RPC.
 
+* [Natively Submitting HTML Forms in iOS](https://gkbrown.org/2017/05/19/natively-submitting-html-forms-in-ios/)
+
+    Outlines how MarkupKit and HTTP-RPC can be used to natively submit HTML forms in an iOS application.
+
 * ["A Lightweight Alternative to JAX-RS"](https://gkbrown.org/2017/03/07/a-lightweight-alternative-to-jax-rs/), 3/7/2017
 
     Introduces HTTP-RPC's support for implementing REST services in Java.
