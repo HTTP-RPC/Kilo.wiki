@@ -1,8 +1,12 @@
 Articles about HTTP-RPC.
 
+* [Dynamically Loading Recycler View Images in Android](https://gkbrown.org/2017/07/14/dynamically-loading-recycler-view-images-in-android/), 7/14/2017
+
+    Demonstrates how images can be dynamically loaded to populate recycler view items in Android.
+
 * [Dynamically Loading Table View Images in iOS](https://gkbrown.org/2017/07/07/dynamically-loading-table-view-images-in-ios/), 7/7/2017
 
-    Demonstrates how images can be dynamically loaded as needed to populate table view cells in iOS.
+    Demonstrates how images can be dynamically loaded to populate table view cells in iOS.
 
 * [Caching Web Service Response Data in iOS](https://gkbrown.org/2017/06/26/caching-web-service-response-data-in-ios/), 6/26/2017
 
