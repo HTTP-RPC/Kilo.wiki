@@ -61,7 +61,7 @@ The sample application presents two views. The first view displays a list of use
 
 ### iOS Client 
 
-[[Client-Example-iOS1.png]]&nbsp;[[Client-Example-iOS2.png]]
+<img src="Client-Example-iOS1.png" width="300px"/> <img src="Client-Example-iOS2.png" width="300px"/>
 
 * [AppDelegate.swift](https://github.com/gk-brown/HTTP-RPC/blob/master/Client/Objective-C/HTTPRPC-iOS/HTTPRPCExample/AppDelegate.swift) - initializes service proxy
 * [UserViewController.swift](https://github.com/gk-brown/HTTP-RPC/blob/master/Client/Objective-C/HTTPRPC-iOS/HTTPRPCExample/UserViewController.swift) - presents list of users
@@ -69,7 +69,7 @@ The sample application presents two views. The first view displays a list of use
 
 ## Android Client
 
-[[Client-Example-Android1.png]]&nbsp;[[Client-Example-Android2.png]]
+<img src="Client-Example-Android1.png" width="300px"/> <img src="Client-Example-Android2.png" width="300px"/>
 
 * [ExampleApplication.java](https://github.com/gk-brown/HTTP-RPC/blob/master/Client/Java/httprpc-example/app/src/main/java/org/httprpc/example/ExampleApplication.java) - initializes service proxy
 * [UserActivity.java](https://github.com/gk-brown/HTTP-RPC/blob/master/Client/Java/httprpc-example/app/src/main/java/org/httprpc/example/UserActivity.java) - presents list of users

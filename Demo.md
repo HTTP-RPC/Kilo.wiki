@@ -21,10 +21,9 @@ New notes can be added via POST, and existing notes can be removed via DELETE.
 ## iOS Client Application
 The [iOS client](https://github.com/gk-brown/HTTP-RPC/tree/master/Client/Objective-C/HTTPRPC-iOS/HTTPRPCDemo) allows users to manage notes from an iOS device:
 
-[[Demo-iOS1.png]]&nbsp;[[Demo-iOS2.png]]
+<img src="Demo-iOS1.png" width="300px"/> <img src="Demo-iOS2.png" width="300px"/>
 
 ## Android Client Application
 The [Android client](https://github.com/gk-brown/HTTP-RPC/tree/master/Client/Java/httprpc-demo) allows users to manage notes from an Android device:
 
-[[Demo-Android1.png]]&nbsp;[[Demo-Android2.png]]
-
+<img src="Demo-Android1.png" width="300px"/> <img src="Demo-Android2.png" width="300px"/>
