@@ -9,5 +9,3 @@ For more information, please see the following:
 * [[Articles]] - Articles about HTTP-RPC
 
 For complete project documentation, see the [README](https://github.com/gk-brown/HTTP-RPC/blob/master/README.md). 
-
-Please feel free to [email](mailto:gk_brown@icloud.com?subject=HTTP-RPC) me with any questions or comments, or visit the [HTTP-RPC](https://gitter.im/HTTP-RPC/Lobby) channel on Gitter.
