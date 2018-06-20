@@ -6,6 +6,5 @@ For more information, please see the following:
 * [[Client Example]] - Practical client example implemented using HTTP-RPC
 * [[Server Examples]] - Example REST services implemented using HTTP-RPC
 * [[Deployment]] - Guide to deploying HTTP-RPC-based applications
-* [[Articles]] - Articles about HTTP-RPC
 
 For complete project documentation, see the [README](https://github.com/gk-brown/HTTP-RPC/blob/master/README.md). 
